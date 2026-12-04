@@ -171,6 +171,9 @@
   }, {
       "groupName": "stylint",
       "matchDepNames": ["stylelint**"]
+  }, {
+      "groupName": "sentry",
+      "matchDepNames": ["@sentry/{/,}**"]
   }],
   "pinDigests": true,
   "platformAutomerge": true,
