@@ -64,11 +64,11 @@
         "postcss{/,}**"
       ]
   }, {
-      "groupName": "babel",
-      "matchDepNames": "/babel/"
-  }, {
       "groupName": "react",
       "matchDepNames": "/react/"
+  }, {
+      "groupName": "babel",
+      "matchDepNames": "/babel/"
   }, {
       "groupName": "dnd-kit",
       "matchDepNames": [
