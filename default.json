@@ -14,6 +14,7 @@
       "group:recommended",
       "npm:unpublishSafe",
       "helpers:disableTypesNodeMajor",
+      "helpers:pinGitHubActionDigestsToSemver",
       ":dependencyDashboardApproval"
   ],
   "labels": ["T-Task", "Dependencies"],
